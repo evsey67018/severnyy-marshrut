@@ -1,0 +1,17 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#11181d"><meta name="description" content="Северный маршрут — поездка от первого лица, четыре сезона и свободная дорога."><title>Северный маршрут</title><link rel="stylesheet" href="./game.css"></head><body>
+<div id="stage" aria-label="Вид из машины"><canvas id="view"></canvas><canvas id="weather"></canvas></div>
+<div id="vignette"></div>
+<main id="menu"><div class="leadin"><span class="tag">СИМУЛЯТОР ВОЖДЕНИЯ</span><span class="line"></span></div><h1>Северный<br>маршрут<span>.</span></h1><p>Пустые дороги, засыпающий город и четыре сезона. Садись за руль и выбирай, куда свернуть.</p><button id="play" type="button" disabled><span class="playIcon" aria-hidden="true">▶</span><span>Загрузка…</span></button><div class="keys"><div><b>W A S D</b> Вождение</div><div><b>E / R</b> Передачи + / −</div><div><b>МЫШЬ</b> Осмотр</div></div><div class="menutouch">Поверни телефон горизонтально для широкого обзора.</div><div id="error" role="alert"></div></main>
+<div id="previewSeason"><span class="seasonDot"></span><span id="menuSeason">Лето</span></div>
+<div id="hud" hidden>
+ <div id="topLeft"><button id="pause" type="button" aria-label="Меню">Ⅱ</button><button id="reset" type="button" aria-label="Вернуться на старт" title="Вернуться на старт">↺</button></div>
+ <div id="clocks"><div class="clockRow"><span id="dayIcon" aria-hidden="true"></span><span id="clock">08:15</span></div><div id="season">Лето</div><div class="worldButtons"><button id="timeShift" type="button" title="Переключить день и ночь">Время</button><button id="weatherShift" type="button" title="Изменить погоду">Погода</button></div><div id="mode" aria-live="polite"></div></div>
+ <div id="cluster"><div class="speed"><span id="speed">0</span><small>КМ/Ч</small></div><div class="divider"></div><div class="gear"><span id="gear">1</span><small>ПЕРЕДАЧА</small></div></div>
+ <div id="help">Перетащи указатель, чтобы осмотреться · Esc — меню</div>
+ <div id="touch">
+  <div id="steer" role="slider" aria-label="Руль" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0"><div id="steerDisc"><span></span></div></div>
+  <div id="shiftControls"><button id="down" type="button" aria-label="Понизить передачу">−</button><button id="up" type="button" aria-label="Повысить передачу">+</button></div>
+  <div id="pedals"><button id="brake" type="button">ТОРМОЗ</button><button id="gas" type="button">ГАЗ</button></div>
+ </div>
+</div>
+<script type="module" src="./main.mjs"></script></body></html>
